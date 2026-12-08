@@ -13,6 +13,7 @@ favicon.ico/.svg      Favicons
 apple-touch-icon.png  iOS home screen icon
 assets/               Logos (light/dark) and the 1200x630 Open Graph image
 .nojekyll             Tells GitHub Pages to serve files as-is
+CNAME                 Custom domain for GitHub Pages
 ```
 
 ## Local preview
@@ -26,6 +27,8 @@ python -m http.server 8000
 ## Deploy
 
 GitHub Pages serves the `master` branch root. Every push to `master` publishes.
+
+Custom domain: `laotrapunta.com` (set by the `CNAME` file; DNS lives in Cloudflare, records in DNS-only mode).
 
 ## Brand
 
