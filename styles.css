@@ -130,6 +130,36 @@ body {
   margin: 0;
 }
 
+/* 404 page */
+.hero__title a {
+  display: block;
+  border-radius: 0.5rem;
+}
+
+.hero__title a:focus-visible {
+  outline: 3px solid var(--thread);
+  outline-offset: 3px;
+}
+
+.notfound__code {
+  margin: 0 0 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.notfound__title {
+  margin: 0 0 0.75rem;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.link--center {
+  justify-content: center;
+}
+
 @media (max-width: 22rem) {
   .link__handle {
     display: none;

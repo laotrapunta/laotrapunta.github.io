@@ -8,6 +8,7 @@ Plain static HTML and CSS: no build step, no dependencies.
 
 ```
 index.html            Page markup, meta and Open Graph tags
+404.html              Not-found page (GitHub Pages serves it for any missing URL; uses absolute paths)
 styles.css            Styles (brand palette, light/dark via prefers-color-scheme)
 favicon.ico/.svg      Favicons
 apple-touch-icon.png  iOS home screen icon
